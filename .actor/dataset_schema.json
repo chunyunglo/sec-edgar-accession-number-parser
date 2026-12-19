@@ -1,0 +1,181 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "input": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "input",
+        "example": "0000320193-23-000106"
+      },
+      "status": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "status",
+        "example": "ok"
+      },
+      "accessionNumber": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "accessionNumber",
+        "example": "0000320193-23-000106"
+      },
+      "filerIdPrefix": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "filerIdPrefix",
+        "example": "0000320193"
+      },
+      "year": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "year",
+        "example": 2023
+      },
+      "sequence": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "sequence",
+        "example": 106
+      },
+      "cik": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "cik",
+        "example": "320193"
+      },
+      "cikPadded": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "cikPadded",
+        "example": "0000320193"
+      },
+      "folderUrl": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "folderUrl",
+        "example": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/"
+      },
+      "indexUrl": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "indexUrl",
+        "example": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/0000320193-23-000106-index.htm"
+      },
+      "submissionsApiUrl": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "submissionsApiUrl",
+        "example": "https://data.sec.gov/submissions/CIK0000320193.json"
+      },
+      "companyFactsUrl": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "companyFactsUrl",
+        "example": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json"
+      },
+      "message": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "message",
+        "example": "Parsed."
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "input",
+          "status",
+          "accessionNumber",
+          "filerIdPrefix",
+          "year",
+          "sequence",
+          "cik",
+          "cikPadded",
+          "folderUrl",
+          "indexUrl",
+          "submissionsApiUrl",
+          "companyFactsUrl",
+          "message"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "input": {
+            "label": "input"
+          },
+          "status": {
+            "label": "status"
+          },
+          "accessionNumber": {
+            "label": "accessionNumber"
+          },
+          "filerIdPrefix": {
+            "label": "filerIdPrefix"
+          },
+          "year": {
+            "label": "year"
+          },
+          "sequence": {
+            "label": "sequence"
+          },
+          "cik": {
+            "label": "cik"
+          },
+          "cikPadded": {
+            "label": "cikPadded"
+          },
+          "folderUrl": {
+            "label": "folderUrl"
+          },
+          "indexUrl": {
+            "label": "indexUrl"
+          },
+          "submissionsApiUrl": {
+            "label": "submissionsApiUrl"
+          },
+          "companyFactsUrl": {
+            "label": "companyFactsUrl"
+          },
+          "message": {
+            "label": "message"
+          }
+        }
+      }
+    }
+  }
+}

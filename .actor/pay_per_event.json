@@ -1,0 +1,7 @@
+{
+  "call": {
+    "eventTitle": "Parse call (up to 500 items)",
+    "eventDescription": "Parse call (up to 500 items)",
+    "eventPriceUsd": 0.002
+  }
+}
