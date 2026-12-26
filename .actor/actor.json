@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "sec-edgar-accession-number-parser",
+  "title": "SEC EDGAR Accession Number Parser & Link Builder",
+  "description": "Parse SEC EDGAR accession numbers or filing URLs into filer ID, year and sequence, and build the EDGAR filing index, folder and data.sec.gov API links. Offline, no API key.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "usesStandbyMode": true,
+  "webServerMcpPath": "/mcp",
+  "defaultMemoryMbytes": 256,
+  "minMemoryMbytes": 256,
+  "outputSchema": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "readme": "../README.md"
+}

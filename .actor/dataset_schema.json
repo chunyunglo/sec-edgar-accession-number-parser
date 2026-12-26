@@ -1,0 +1,129 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "input": {
+        "description": "input",
+        "example": "0000320193-23-000106"
+      },
+      "status": {
+        "description": "status",
+        "example": "ok"
+      },
+      "accessionNumber": {
+        "description": "accessionNumber",
+        "example": "0000320193-23-000106"
+      },
+      "filerIdPrefix": {
+        "description": "filerIdPrefix",
+        "example": "0000320193"
+      },
+      "year": {
+        "description": "year",
+        "example": 2023
+      },
+      "sequence": {
+        "description": "sequence",
+        "example": 106
+      },
+      "cik": {
+        "description": "cik",
+        "example": "320193"
+      },
+      "cikPadded": {
+        "description": "cikPadded",
+        "example": "0000320193"
+      },
+      "folderUrl": {
+        "description": "folderUrl",
+        "example": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/"
+      },
+      "indexUrl": {
+        "description": "indexUrl",
+        "example": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/0000320193-23-000106-index.htm"
+      },
+      "submissionsApiUrl": {
+        "description": "submissionsApiUrl",
+        "example": "https://data.sec.gov/submissions/CIK0000320193.json"
+      },
+      "companyFactsUrl": {
+        "description": "companyFactsUrl",
+        "example": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json"
+      },
+      "message": {
+        "description": "message",
+        "example": "Parsed."
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "input",
+          "status",
+          "accessionNumber",
+          "filerIdPrefix",
+          "year",
+          "sequence",
+          "cik",
+          "cikPadded",
+          "folderUrl",
+          "indexUrl",
+          "submissionsApiUrl",
+          "companyFactsUrl",
+          "message"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "input": {
+            "label": "input"
+          },
+          "status": {
+            "label": "status"
+          },
+          "accessionNumber": {
+            "label": "accessionNumber"
+          },
+          "filerIdPrefix": {
+            "label": "filerIdPrefix"
+          },
+          "year": {
+            "label": "year"
+          },
+          "sequence": {
+            "label": "sequence"
+          },
+          "cik": {
+            "label": "cik"
+          },
+          "cikPadded": {
+            "label": "cikPadded"
+          },
+          "folderUrl": {
+            "label": "folderUrl"
+          },
+          "indexUrl": {
+            "label": "indexUrl"
+          },
+          "submissionsApiUrl": {
+            "label": "submissionsApiUrl"
+          },
+          "companyFactsUrl": {
+            "label": "companyFactsUrl"
+          },
+          "message": {
+            "label": "message"
+          }
+        }
+      }
+    }
+  }
+}

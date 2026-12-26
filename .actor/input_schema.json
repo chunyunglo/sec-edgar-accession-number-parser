@@ -1,0 +1,27 @@
+{
+  "title": "SEC EDGAR Accession Number Parser & Link Builder",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "items": {
+      "title": "Accession numbers or EDGAR URLs",
+      "type": "array",
+      "editor": "stringList",
+      "description": "List of 1 to 500 strings. Each is either an SEC accession number (18 digits, with or without dashes, e.g. 0000320193-23-000106) or an sec.gov URL of the form https://www.sec.gov/Archives/edgar/data/<CIK>/<accession>/<file>.",
+      "prefill": [
+        "0000320193-23-000106",
+        "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm"
+      ]
+    },
+    "cik": {
+      "title": "Company CIK (optional)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Optional SEC Central Index Key of the filing company, 1 to 10 digits (leading zeros allowed). Used to build links for plain accession numbers. A CIK found inside a URL takes priority.",
+      "prefill": "320193"
+    }
+  },
+  "required": [
+    "items"
+  ]
+}
