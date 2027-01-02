@@ -1,0 +1,28 @@
+{
+  "name": "sec-edgar-accession-number-parser",
+  "description": "Parse SEC EDGAR accession numbers or filing URLs into filer ID, year and sequence, and build the EDGAR filing index, folder and data.sec.gov API links. Offline, no API key.",
+  "pricing": {
+    "event": "call",
+    "title": "Parse call (up to 500 items)",
+    "usd": 0.002,
+    "per": "run"
+  },
+  "input": {
+    "type": "object",
+    "properties": {
+      "items": {
+        "title": "Accession numbers or EDGAR URLs",
+        "type": "array",
+        "description": "List of 1 to 500 strings. Each is either an SEC accession number (18 digits, with or without dashes, e.g. 0000320193-23-000106) or an sec.gov URL of the form https://www.sec.gov/Archives/edgar/data/<CIK>/<accession>/<file>."
+      },
+      "cik": {
+        "title": "Company CIK (optional)",
+        "type": "string",
+        "description": "Optional SEC Central Index Key of the filing company, 1 to 10 digits (leading zeros allowed). Used to build links for plain accession numbers. A CIK found inside a URL takes priority."
+      }
+    },
+    "required": [
+      "items"
+    ]
+  }
+}
